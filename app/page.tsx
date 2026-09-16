@@ -67,7 +67,7 @@ export default function HomePage() {
 
     <section id="trabalho" className="work-section"><div className="section-shell">
       <div className="section-heading gallery-heading"><div><p className="eyebrow"><span /> Trabalho em campo</p><h2>Uma vistoria feita com atenção aos detalhes.</h2></div><p>Registros reais de inspeções em imóveis.</p></div>
-      <div className="photo-grid">{['vistoria_03.jpeg','vistoria_04.jpeg','vistoria_05.jpeg','vistoria_06.jpeg','vistoria_07.jpeg'].map((image,index) => <figure key={image} className={`photo-${index + 1}`}><img src={`/assets/${image}`} alt={`Registro de vistoria técnica ${index + 1}`} /></figure>)}</div>
+      <div className="photo-grid">{['vistoria_03.jpeg','vistoria_04.jpeg','vistoria_05.jpeg','vistoria_06.jpeg','vistoria_07.jpeg','vistoria_08.jpeg','vistoria_09.jpeg','vistoria_10.jpeg'].map((image,index) => <figure key={image} className={`photo-${index + 1}`}><img src={`/assets/${image}`} alt={`Registro de vistoria técnica ${index + 1}`} /></figure>)}</div>
     </div></section>
 
     <section className="testimonials-section section-shell"><div className="section-heading centered"><p className="eyebrow"><span /> Quem já contou com nosso trabalho</p><h2>Confiança se constrói em cada atendimento.</h2></div><div className="testimonial-grid">{['depoimento.jpeg','depoimento1.jpeg','depoimento02.jpeg'].map((image,index) => <figure className="testimonial" key={image}><img src={`/assets/${image}`} alt={`Mensagem de cliente ${index + 1} recebida pelo WhatsApp`} /></figure>)}</div></section>
