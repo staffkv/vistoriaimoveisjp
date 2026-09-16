@@ -1,4 +1,4 @@
-import { ArrowRight, Check, ChevronRight, ClipboardCheck, Home, MapPin, MessageCircle, ShieldCheck, Wrench, type LucideIcon } from 'lucide-react';
+import { ArrowRight, Check, ChevronRight, ClipboardCheck, Home, MapPin, MessageCircle, Wrench, type LucideIcon } from 'lucide-react';
 
 const whatsapp = 'https://wa.me/5583999364840?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento%20para%20vistoria%20de%20imóvel.';
 const checks = ['Pisos, revestimentos, pintura e forros', 'Portas, janelas, esquadrias e fechaduras', 'Tomadas e pontos elétricos acessíveis', 'Torneiras, ralos e escoamento aparente', 'Sinais de infiltração, umidade e fissuras', 'Registros fotográficos das condições encontradas'];
@@ -18,10 +18,17 @@ function Button({ children, light = false }: { children: React.ReactNode; light?
   return <a className={`button ${light ? 'button-light' : 'button-primary'}`} href={whatsapp} target="_blank" rel="noreferrer">{children}</a>;
 }
 
+function WhatsAppButton() {
+  return <a className="whatsapp-float" href={whatsapp} target="_blank" rel="noreferrer" aria-label="Falar com a Vistoria de Imóveis JP pelo WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.2A12.8 12.8 0 0 0 5 22.55L3.35 28.7l6.3-1.6A12.8 12.8 0 1 0 16 3.2Zm0 23.35a10.5 10.5 0 0 1-5.35-1.46l-.38-.23-3.74.95 1-3.64-.25-.4A10.5 10.5 0 1 1 16 26.55Zm5.76-7.87c-.31-.16-1.84-.91-2.12-1.01-.29-.1-.5-.16-.71.16-.21.31-.81 1.01-.99 1.22-.18.21-.36.24-.67.08-.31-.16-1.33-.49-2.53-1.56-.94-.84-1.57-1.87-1.75-2.18-.18-.31-.02-.48.14-.64.14-.14.31-.36.47-.54.16-.18.21-.31.31-.52.1-.21.05-.39-.03-.55-.08-.16-.71-1.71-.97-2.34-.25-.61-.51-.53-.71-.54h-.6c-.21 0-.55.08-.84.39-.29.31-1.1 1.07-1.1 2.61s1.13 3.03 1.28 3.24c.16.21 2.22 3.4 5.38 4.76.75.32 1.34.51 1.8.65.76.24 1.45.21 2 .13.61-.09 1.84-.75 2.1-1.48.26-.73.26-1.35.18-1.48-.08-.13-.29-.21-.6-.36Z" /></svg>
+    <span>Fale no WhatsApp</span>
+  </a>;
+}
+
 export default function HomePage() {
   return <main>
     <header className="site-header">
-      <a href="#inicio" className="brand" aria-label="Vistoria de Imóveis JP — início"><span className="brand-mark"><ShieldCheck size={23} /></span><span>Vistoria de<br /><strong>Imóveis JP</strong></span></a>
+      <a href="#inicio" className="brand" aria-label="Vistoria de Imóveis JP — início"><img className="brand-logo" src="/logo.png" alt="Vistoria Imóvel JP" /></a>
       <nav aria-label="Navegação principal"><a href="#servicos">Serviços</a><a href="#processo">Como funciona</a><a href="#trabalho">Nosso trabalho</a><a href="#duvidas">Dúvidas</a></nav>
       <a className="header-cta" href={whatsapp} target="_blank" rel="noreferrer"><MessageCircle size={18} /> Pedir orçamento</a>
     </header>
@@ -76,6 +83,7 @@ export default function HomePage() {
 
     <section className="final-cta section-shell"><div><p className="eyebrow"><span /> Antes de receber as chaves</p><h2>Seu imóvel é uma conquista.<br />Cuide dele desde o primeiro dia.</h2></div><div><p>Conte qual imóvel você precisa vistoriar e receba um orçamento personalizado pelo WhatsApp.</p><Button>Solicitar orçamento <MessageCircle size={19} /></Button></div></section>
 
-    <footer><div className="section-shell footer-inner"><a href="#inicio" className="brand"><span className="brand-mark"><ShieldCheck size={23} /></span><span>Vistoria de<br /><strong>Imóveis JP</strong></span></a><div><strong>Atendimento</strong><p>Segunda a sexta: 08h às 17h<br />Sábado: 08h às 12h</p></div><div><strong>Fale conosco</strong><p><a href={whatsapp} target="_blank" rel="noreferrer">(83) 99936-4840</a><br /><a href="https://instagram.com/vistoriadeimoveisjp" target="_blank" rel="noreferrer">@vistoriadeimoveisjp</a></p></div></div><div className="section-shell footer-bottom">Vistoria técnica de imóveis em João Pessoa — PB <span>© {new Date().getFullYear()}</span></div></footer>
+    <footer><div className="section-shell footer-inner"><a href="#inicio" className="brand"><img className="brand-logo" src="/logo.png" alt="Vistoria Imóvel JP" /></a><div><strong>Atendimento</strong><p>Segunda a sexta: 08h às 17h<br />Sábado: 08h às 12h</p></div><div><strong>Fale conosco</strong><p><a href={whatsapp} target="_blank" rel="noreferrer">(83) 99936-4840</a><br /><a href="https://instagram.com/vistoriadeimoveisjp" target="_blank" rel="noreferrer">@vistoriadeimoveisjp</a></p></div></div><div className="section-shell footer-bottom">Vistoria técnica de imóveis em João Pessoa — PB <span>© {new Date().getFullYear()}</span></div></footer>
+    <WhatsAppButton />
   </main>;
 }

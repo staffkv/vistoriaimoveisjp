@@ -1,0 +1,15 @@
+# Vistoria de Imóveis JP
+
+> A Vistoria de Imóveis JP realiza vistorias técnicas de imóveis novos, pré-compra e pós-obra em João Pessoa e região, com registro fotográfico e documentação das condições aparentes encontradas.
+
+A empresa atende imóveis residenciais e comerciais mediante agendamento. O escopo é definido de acordo com o tipo de imóvel e a necessidade do cliente.
+
+## Site
+
+- [Página inicial](https://vistoriaimoveisjp.com.br/): Serviços, processo de atendimento, área de cobertura, dúvidas frequentes e formas de contato.
+- [Sitemap](https://vistoriaimoveisjp.com.br/sitemap.xml): Lista de páginas públicas disponíveis no site.
+
+## Contato
+
+- [WhatsApp](https://wa.me/5583999364840): Solicitação de orçamento e agendamento de vistoria.
+- [Instagram](https://instagram.com/vistoriadeimoveisjp): Perfil oficial da Vistoria de Imóveis JP.
