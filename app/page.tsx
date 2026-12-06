@@ -1,11 +1,13 @@
 import { ArrowRight, Check, ChevronRight, ClipboardCheck, Home, MapPin, MessageCircle, Wrench, type LucideIcon } from 'lucide-react';
+import Link from 'next/link';
+import { servicePages, type ServicePageData } from '@/lib/service-pages';
 
 const whatsapp = 'https://wa.me/5583999364840?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento%20para%20vistoria%20de%20imóvel.';
 const checks = ['Pisos, revestimentos, pintura e forros', 'Portas, janelas, esquadrias e fechaduras', 'Tomadas e pontos elétricos acessíveis', 'Torneiras, ralos e escoamento aparente', 'Sinais de infiltração, umidade e fissuras', 'Registros fotográficos das condições encontradas'];
-const services: [LucideIcon, string, string, string][] = [
-  [Home, '01', 'Imóvel novo', 'Vistoria de apartamento ou casa antes do recebimento das chaves, com registro das condições aparentes encontradas.'],
-  [ClipboardCheck, '02', 'Compra de imóvel', 'Conheça melhor o estado aparente do imóvel antes de avançar na negociação.'],
-  [Wrench, '03', 'Entrega e pós-obra', 'Identifique e documente pontos que merecem atenção durante o processo de entrega.'],
+const services: [LucideIcon, string, ServicePageData][] = [
+  [Home, '01', servicePages.newProperty],
+  [ClipboardCheck, '02', servicePages.prePurchase],
+  [Wrench, '03', servicePages.postWork],
 ];
 const steps = [
   ['Conte sobre o imóvel', 'Envie localização, tipo de imóvel e data desejada pelo WhatsApp.'],
@@ -59,7 +61,7 @@ export default function HomePage() {
 
     <section id="servicos" className="services-section"><div className="section-shell">
       <div className="section-heading service-heading"><div><p className="eyebrow light"><span /> Serviços</p><h2>O momento certo para olhar cada detalhe.</h2></div><p>O escopo é definido de acordo com o tipo de imóvel e a necessidade da sua contratação.</p></div>
-      <div className="services-grid">{services.map(([Icon, number, title, text]) => <article className="service-card" key={number as string}><div className="service-top"><span className="service-icon"><Icon size={26} /></span><span>{number}</span></div><h3>{title}</h3><p>{text}</p></article>)}</div>
+      <div className="services-grid">{services.map(([Icon, number, service]) => <article className="service-card" key={number}><div className="service-top"><span className="service-icon"><Icon size={26} /></span><span>{number}</span></div><h3><Link href={service.path}>{service.cardTitle}</Link></h3><p>{service.cardDescription}</p><Link className="service-card-link" href={service.path}>Saiba mais <ArrowRight size={16} /></Link></article>)}</div>
       <Button light>Falar sobre meu imóvel <MessageCircle size={18} /></Button>
     </div></section>
 
