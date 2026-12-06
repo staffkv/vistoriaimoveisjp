@@ -3,7 +3,7 @@ import { ArrowRight, Check, ChevronRight, ClipboardCheck, Home, MapPin, MessageC
 const whatsapp = 'https://wa.me/5583999364840?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento%20para%20vistoria%20de%20imóvel.';
 const checks = ['Pisos, revestimentos, pintura e forros', 'Portas, janelas, esquadrias e fechaduras', 'Tomadas e pontos elétricos acessíveis', 'Torneiras, ralos e escoamento aparente', 'Sinais de infiltração, umidade e fissuras', 'Registros fotográficos das condições encontradas'];
 const services: [LucideIcon, string, string, string][] = [
-  [Home, '01', 'Imóvel novo', 'Receba as chaves com um registro técnico das condições aparentes do seu apartamento ou casa.'],
+  [Home, '01', 'Imóvel novo', 'Vistoria de apartamento ou casa antes do recebimento das chaves, com registro das condições aparentes encontradas.'],
   [ClipboardCheck, '02', 'Compra de imóvel', 'Conheça melhor o estado aparente do imóvel antes de avançar na negociação.'],
   [Wrench, '03', 'Entrega e pós-obra', 'Identifique e documente pontos que merecem atenção durante o processo de entrega.'],
 ];
@@ -36,7 +36,7 @@ export default function HomePage() {
     <section id="inicio" className="hero section-shell">
       <div className="hero-copy">
         <p className="eyebrow"><span /> Vistoria técnica em João Pessoa e região</p>
-        <h1>Receba seu imóvel novo <em>com mais segurança.</em></h1>
+        <h1>Vistoria de imóveis em João Pessoa <em>antes de receber as chaves.</em></h1>
         <p className="hero-text">Inspeção técnica para identificar e registrar falhas aparentes antes da entrega das chaves, compra ou ocupação do seu imóvel.</p>
         <div className="hero-actions"><Button>Solicitar orçamento <ArrowRight size={19} /></Button><span className="click-trigger">Resposta pelo WhatsApp • Atendimento agendado</span></div>
         <div className="hero-trust"><span><Check size={16} /> Registro fotográfico</span><span><Check size={16} /> Atendimento profissional</span><span><Check size={16} /> João Pessoa — PB</span></div>
@@ -75,7 +75,8 @@ export default function HomePage() {
     <section className="coverage-section"><div className="section-shell coverage-inner"><div className="coverage-map"><MapPin size={34} /><div className="map-ring ring-one" /><div className="map-ring ring-two" /></div><div><p className="eyebrow light"><span /> Área de atendimento</p><h2>João Pessoa e região.</h2><p>Atendimento para imóveis residenciais e comerciais mediante agendamento. Consulte disponibilidade para sua localização.</p></div><Button light>Consultar disponibilidade <ArrowRight size={18} /></Button></div></section>
 
     <section id="duvidas" className="section-shell faq-section"><div className="section-heading narrow"><p className="eyebrow"><span /> Perguntas frequentes</p><h2>Informação clara para a sua decisão.</h2></div><div className="faq-list">
-      <details open><summary>O que é avaliado durante a vistoria?<ChevronRight size={20} /></summary><p>São observados os elementos acessíveis previstos no escopo contratado, como acabamentos, esquadrias, instalações aparentes, áreas molhadas e sinais visíveis de umidade ou irregularidades.</p></details>
+      <details open><summary>Vocês fazem vistoria de apartamento em João Pessoa?<ChevronRight size={20} /></summary><p>Sim. Atendemos apartamentos e outros imóveis residenciais e comerciais em João Pessoa e região, mediante agendamento. A inspeção observa os elementos aparentes e acessíveis definidos no escopo contratado.</p></details>
+      <details><summary>O que é avaliado na vistoria de um apartamento?<ChevronRight size={20} /></summary><p>São verificados os elementos acessíveis previstos no escopo, como pisos e revestimentos, pintura, portas, janelas, pontos elétricos aparentes, torneiras, ralos e sinais visíveis de umidade ou fissuras. A vistoria não envolve ensaios invasivos nem investigação de problemas ocultos.</p></details>
       <details><summary>Quando devo fazer a vistoria de imóvel novo?<ChevronRight size={20} /></summary><p>Preferencialmente antes da conclusão do recebimento, para que as condições aparentes identificadas possam ser registradas no momento adequado.</p></details>
       <details><summary>O que recebo após a inspeção?<ChevronRight size={20} /></summary><p>Conforme o serviço contratado, você recebe a documentação técnica com descrição das condições observadas e registros fotográficos.</p></details>
       <details><summary>A vistoria identifica problemas ocultos?<ChevronRight size={20} /></summary><p>A vistoria avalia condições aparentes e elementos acessíveis dentro do escopo. Ela não substitui perícias, ensaios ou avaliações específicas para investigar problemas ocultos.</p></details>

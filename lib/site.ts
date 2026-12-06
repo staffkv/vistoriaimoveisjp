@@ -10,6 +10,6 @@ export const siteUrl = normalizeSiteUrl(
 
 export const siteName = 'Vistoria de Imóveis JP';
 export const siteDescription =
-  'Vistoria técnica de imóveis novos, pré-compra e pós-obra em João Pessoa e região. Registro fotográfico e relatório técnico.';
+  'Vistoria técnica de imóveis em João Pessoa para entrega de chaves, pré-compra e pós-obra. Inspeção de elementos aparentes, registro fotográfico e relatório conforme o escopo contratado.';
 export const whatsappUrl =
   'https://wa.me/5583999364840?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento%20para%20vistoria%20de%20imóvel.';

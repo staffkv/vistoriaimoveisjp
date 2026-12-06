@@ -8,7 +8,7 @@ const geist = Geist({ subsets: ['latin'], variable: '--font-geist', display: 'sw
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'Vistoria de Imóvel Novo em João Pessoa | Recebimento de Chaves',
+    default: 'Vistoria de Imóveis em João Pessoa | Vistoria Técnica',
     template: `%s | ${siteName}`,
   },
   description: siteDescription,
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     locale: 'pt_BR',
     url: '/',
     siteName,
-    title: 'Vistoria de Imóvel Novo em João Pessoa | Recebimento de Chaves',
+    title: 'Vistoria de Imóveis em João Pessoa | Vistoria Técnica',
     description: siteDescription,
     images: [
       {
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Vistoria de Imóvel Novo em João Pessoa | Recebimento de Chaves',
+    title: 'Vistoria de Imóveis em João Pessoa | Vistoria Técnica',
     description: siteDescription,
     images: ['/opengraph-image'],
   },
